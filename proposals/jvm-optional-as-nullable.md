@@ -1,7 +1,7 @@
 # Java `Optional` as Kotlin nullable types
 
 * **Type**: Design proposal
-* **Author**: Sam Gammon (Elide)
+* **Authors**: Sam Gammon, Dario Valdespino (Elide)
 * **Status**: Draft, not yet submitted
 * **Discussion**: none yet
 * **Related YouTrack issue**: to be filed
